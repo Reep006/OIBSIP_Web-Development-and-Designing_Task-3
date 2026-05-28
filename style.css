@@ -1,0 +1,363 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:20px;
+
+  overflow:hidden;
+
+  background:
+  linear-gradient(
+    135deg,
+    #0f172a 0%,
+    #1e3a8a 50%,
+    #7c3aed 100%
+  );
+
+  position:relative;
+}
+
+/* Background Glow Effects */
+
+body::before,
+body::after{
+  content:"";
+  position:absolute;
+  border-radius:50%;
+  filter:blur(80px);
+  z-index:-1;
+}
+
+body::before{
+  width:300px;
+  height:300px;
+  background:#3b82f6;
+  top:-80px;
+  left:-80px;
+}
+
+body::after{
+  width:350px;
+  height:350px;
+  background:#9333ea;
+  bottom:-100px;
+  right:-100px;
+}
+
+/* Main Container */
+
+.container{
+  width:430px;
+
+  padding:45px 40px;
+
+  border-radius:32px;
+
+  background:
+  rgba(255,255,255,0.12);
+
+  border:
+  1px solid rgba(255,255,255,0.15);
+
+  backdrop-filter:blur(18px);
+
+  box-shadow:
+  0 15px 40px rgba(0,0,0,0.35);
+
+  text-align:center;
+
+  animation:fadeIn 1s ease;
+}
+
+/* Icon */
+
+.icon{
+  width:100px;
+  height:100px;
+
+  margin:auto;
+  margin-bottom:25px;
+
+  border-radius:50%;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:48px;
+
+  background:
+  linear-gradient(
+    135deg,
+    #ffffff,
+    #dbeafe
+  );
+
+  box-shadow:
+  0 10px 25px rgba(255,255,255,0.25);
+
+  animation:float 3s ease-in-out infinite;
+}
+
+/* Heading */
+
+.container h1{
+  color:white;
+  font-size:38px;
+  font-weight:700;
+  line-height:1.2;
+  margin-bottom:12px;
+}
+
+.subtitle{
+  color:#dbeafe;
+  font-size:15px;
+  margin-bottom:35px;
+}
+
+/* Input Section */
+
+.input-box{
+  margin-bottom:24px;
+  text-align:left;
+}
+
+.input-box label{
+  display:block;
+
+  margin-bottom:10px;
+
+  color:#f8fafc;
+
+  font-size:15px;
+  font-weight:500;
+}
+
+.input-box input,
+.input-box select{
+  width:100%;
+
+  padding:18px;
+
+  border:none;
+  outline:none;
+
+  border-radius:18px;
+
+  font-size:16px;
+
+  background:
+  rgba(255,255,255,0.95);
+
+  color:#111827;
+
+  transition:0.3s ease;
+}
+
+/* Input Hover */
+
+.input-box input:focus,
+.input-box select:focus{
+
+  transform:translateY(-2px);
+
+  box-shadow:
+  0 0 0 4px rgba(255,255,255,0.2),
+  0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+
+.btn-group{
+  display:flex;
+  gap:15px;
+  margin-top:10px;
+}
+
+.btn-group button{
+  flex:1;
+
+  padding:17px;
+
+  border:none;
+
+  border-radius:18px;
+
+  font-size:18px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s ease;
+}
+
+/* Convert Button */
+
+#convertBtn{
+  background:
+  linear-gradient(
+    135deg,
+    #ffffff,
+    #dbeafe
+  );
+
+  color:#4f46e5;
+
+  box-shadow:
+  0 8px 20px rgba(255,255,255,0.15);
+}
+
+#convertBtn:hover{
+
+  transform:
+  translateY(-4px);
+
+  box-shadow:
+  0 12px 25px rgba(255,255,255,0.2);
+}
+
+/* Reset Button */
+
+#resetBtn{
+  background:
+  linear-gradient(
+    135deg,
+    #ff4d6d,
+    #e11d48
+  );
+
+  color:white;
+
+  box-shadow:
+  0 8px 20px rgba(255,77,109,0.3);
+}
+
+#resetBtn:hover{
+
+  transform:
+  translateY(-4px);
+
+  box-shadow:
+  0 12px 25px rgba(255,77,109,0.4);
+}
+
+/* Result Box */
+
+.result-box{
+  margin-top:32px;
+
+  padding:28px;
+
+  border-radius:24px;
+
+  background:
+  rgba(255,255,255,0.12);
+
+  border:
+  1px solid rgba(255,255,255,0.15);
+
+  backdrop-filter:blur(10px);
+
+  transition:0.4s;
+}
+
+.result-box h3{
+  color:#f8fafc;
+
+  font-size:18px;
+
+  margin-bottom:15px;
+}
+
+.result-box p{
+  color:white;
+
+  font-size:40px;
+
+  font-weight:700;
+
+  letter-spacing:1px;
+}
+
+/* Animations */
+
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@keyframes pop{
+
+  0%{
+    transform:scale(0.85);
+    opacity:0.5;
+  }
+
+  100%{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+/* Floating Icon Animation */
+
+@keyframes float{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-8px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+  .container{
+    width:100%;
+    padding:35px 25px;
+  }
+
+  .container h1{
+    font-size:30px;
+  }
+
+  .btn-group{
+    flex-direction:column;
+  }
+
+  .result-box p{
+    font-size:30px;
+  }
+
+  .icon{
+    width:85px;
+    height:85px;
+    font-size:40px;
+  }
+}

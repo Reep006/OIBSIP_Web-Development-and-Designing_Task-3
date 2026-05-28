@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+  <title>
+    Temperature Converter
+  </title>
+
+  <!-- CSS -->
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+  <!-- Google Font -->
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+</head>
+<body>
+  <div class="container">
+    <!-- Icon -->
+    <div class="icon">
+      🌡️
+    </div>
+    <!-- Heading -->
+    <h1>
+      Temperature Converter
+    </h1>
+    <p class="subtitle">
+      Convert temperatures instantly
+    </p>
+    <!-- Input -->
+    <div class="input-box">
+      <label>
+        Enter Temperature
+      </label>
+      <input
+        type="text"
+        id="temperature"
+        placeholder="Enter value"
+      >
+    </div>
+    <!-- Dropdown -->
+    <div class="input-box">
+      <label>
+        Select Conversion
+      </label>
+      <select id="unit">
+        <option value="c_to_f">
+          Celsius → Fahrenheit
+        </option>
+        <option value="c_to_k">
+          Celsius → Kelvin
+        </option>
+        <option value="f_to_c">
+          Fahrenheit → Celsius
+        </option>
+        <option value="f_to_k">
+          Fahrenheit → Kelvin
+        </option>
+        <option value="k_to_c">
+          Kelvin → Celsius
+        </option>
+        <option value="k_to_f">
+          Kelvin → Fahrenheit
+        </option>
+      </select>
+    </div>
+    <!-- Buttons -->
+    <div class="btn-group">
+      <button id="convertBtn">
+        Convert
+      </button>
+      <button id="resetBtn">
+        Reset
+      </button>
+    </div>
+    <!-- Result -->
+    <div class="result-box">
+      <h3>
+        Converted Temperature
+      </h3>
+      <p id="result">
+        --
+      </p>
+    </div>
+  </div>
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
